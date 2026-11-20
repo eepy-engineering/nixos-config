@@ -1,13 +1,16 @@
 { pkgs, config, ... }:
 let
   domain = "sanae6.ca";
+  http2 = true;
 in
 {
   services = {
     nginx = {
       enable = true;
+      package = pkgs.master-pkgs.nginxStable;
       virtualHosts = {
         ${domain} = {
+          inherit http2;
           forceSSL = true;
           useACMEHost = domain;
           serverAliases = [
@@ -36,6 +39,7 @@ in
           };
         };
         "knot.${domain}" = {
+          inherit http2;
           forceSSL = true;
           useACMEHost = domain;
           acmeRoot = null;
@@ -63,6 +67,7 @@ in
           };
         };
         "git.${domain}" = {
+          inherit http2;
           forceSSL = true;
           useACMEHost = domain;
           acmeRoot = null;
@@ -71,6 +76,7 @@ in
           };
         };
         "traccar.${domain}" = {
+          inherit http2;
           forceSSL = true;
           useACMEHost = domain;
           acmeRoot = null;

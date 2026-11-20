@@ -69,6 +69,7 @@
         bitlang.cobol
         pkgs.open-vsx.evzen-wybitul.magic-racket
         macabeus.vscode-fluent
+        jetbrains.kotlin-server # intellisense only?
       ];
     };
   };
