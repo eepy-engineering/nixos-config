@@ -31,7 +31,9 @@
         slint.slint
 
         # languages
-        pkgs.fenix.rust-analyzer-vscode-extension
+        # nightly breaks on vscodium rn
+        pkgs.open-vsx.rust-lang.rust-analyzer
+        # pkgs.fenix.rust-analyzer-vscode-extension
         tamasfe.even-better-toml
         thenuprojectcontributors.vscode-nushell-lang
         mkornelsen.vscode-arm64
@@ -70,6 +72,7 @@
         pkgs.open-vsx.evzen-wybitul.magic-racket
         macabeus.vscode-fluent
         jetbrains.kotlin-server # intellisense only?
+        leanprover.lean4
       ];
     };
   };

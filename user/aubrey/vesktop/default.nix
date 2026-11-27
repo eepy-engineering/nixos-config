@@ -10,8 +10,8 @@
       splashColor = "rgb(219, 220, 223)";
       splashBackground = "rgb(12, 12, 14)";
       spellCheckLanguages = [
-        "en-US"
-        "us"
+        "en-GB"
+        "en-CA"
       ];
       customTitleBar = false;
       enableMenu = false;
