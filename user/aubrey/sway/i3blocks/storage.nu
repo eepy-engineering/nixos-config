@@ -1,3 +1,3 @@
 let ssd = sys disks | get 0;
-let percent = (($ssd.total - $ssd.free) / $ssd.total) | math round --precision 3;
-$"($percent * 100)% \(($ssd.total - $ssd.free)/($ssd.total)\)" | print
+let percent = (($ssd.total - $ssd.free) / $ssd.total) * 100 | math round --precision 1;
+$"($percent)% \(($ssd.total - $ssd.free)/($ssd.total)\)" | print

@@ -1,6 +1,7 @@
 {
   pkgs,
   config,
+  isDesktop,
   ...
 }:
 {
@@ -57,7 +58,7 @@
     ];
   };
 
-  home.packages = [
+  home.packages = pkgs.lib.mkIf isDesktop [
     pkgs.i3blocks
   ];
 

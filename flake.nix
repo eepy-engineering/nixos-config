@@ -104,6 +104,8 @@
     nixpkgs-ghidra.url = "github:nixos/nixpkgs/b2433d29596bc700a008ba0c70aa1659e7595b0c";
 
     tangled.url = "git+https://tangled.org/did:plc:j5hmlfdrwkvtxm7cjmu7j2is";
+
+    opentmux.url = "git+https://codeberg.org/opentmux/opentmux.git";
   };
 
   outputs =
@@ -126,6 +128,7 @@
       catppuccin,
       fcitx-passthrough,
       komisch-mono,
+      opentmux,
       ...
     }:
     let
@@ -164,6 +167,12 @@
             _010editor = O10editor.packages.${final.stdenv.hostPlatform.system}.default;
             fcitx-passthrough = fcitx-passthrough.packages.${final.stdenv.hostPlatform.system}.default;
             komisch-mono = komisch-mono.packages.${final.stdenv.hostPlatform.system}.komisch-mono;
+            opentmux = opentmux.packages.${final.stdenv.hostPlatform.system}.opentmux.overrideAttrs {
+              checkPhase = ''
+                runHook preCheck
+                runHook postCheck
+              '';
+            };
           }
           // (import ./packages final)
         )

@@ -2,6 +2,7 @@
   config,
   lib,
   pkgs,
+  isDesktop,
   ...
 }:
 with lib;
@@ -96,7 +97,7 @@ with lib.types;
       configPath = pkgs.writeText "config" "${globalText}\n${concatLines blocksTexts}";
     in
     {
-      xdg.configFile."i3blocks/config" = {
+      xdg.configFile."i3blocks/config" = mkIf isDesktop {
         source = configPath;
       };
     };

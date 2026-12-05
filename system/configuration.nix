@@ -45,7 +45,7 @@
     dig
     bottom
     htop
-    tmux
+    opentmux
     ffmpeg
     p7zip
     (wrapHelm kubernetes-helm {

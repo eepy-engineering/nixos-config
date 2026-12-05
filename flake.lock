@@ -852,6 +852,22 @@
     },
     "nixpkgs_4": {
       "locked": {
+        "lastModified": 1794705614,
+        "narHash": "sha256-DZ5eNWHA6heAHwkMt1SBtF1p8Lfgi4ivqdqmgxUZkLs=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "1c872b8c508bbbfebc1b0b74777ff391ce0a574c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_5": {
+      "locked": {
         "lastModified": 1781216227,
         "narHash": "sha256-9mUW6gNwoN2SWc/l0fW4svPNOulXLl8ijqKyeSOGgJE=",
         "owner": "nixos",
@@ -880,6 +896,24 @@
         "owner": "nushell",
         "repo": "nu_scripts",
         "type": "github"
+      }
+    },
+    "opentmux": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_4"
+      },
+      "locked": {
+        "lastModified": 1794949646,
+        "narHash": "sha256-aLHNhzfYurw/DUcmR32OPqaw+N1/NCALcAexYruFBOY=",
+        "ref": "refs/heads/main",
+        "rev": "b4f22ccffc064ea4484b58b32efd80ec16656075",
+        "revCount": 10747,
+        "type": "git",
+        "url": "https://codeberg.org/opentmux/opentmux.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "https://codeberg.org/opentmux/opentmux.git"
       }
     },
     "opnix": {
@@ -953,6 +987,7 @@
         "nixpkgs-smowiki": "nixpkgs-smowiki",
         "nixpkgs-stable": "nixpkgs-stable",
         "nu-scripts": "nu-scripts",
+        "opentmux": "opentmux",
         "opnix": "opnix",
         "pia": "pia",
         "spade-nvim": "spade-nvim",
@@ -1210,7 +1245,7 @@
         "ibm-plex-mono-src": "ibm-plex-mono-src",
         "indigo": "indigo",
         "microvm": "microvm_2",
-        "nixpkgs": "nixpkgs_4",
+        "nixpkgs": "nixpkgs_5",
         "nixpkgs-pds": "nixpkgs-pds",
         "sqlite-lib-src": "sqlite-lib-src",
         "timeless-fonts-src": "timeless-fonts-src"
@@ -1318,11 +1353,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795091293,
-        "narHash": "sha256-JUkgT0FFtwFTNjn+bA9AljIUNHnBm09XBMEy1Sb4Zvo=",
+        "lastModified": 1796929933,
+        "narHash": "sha256-HIxUyCc/aEilaJenbbC5263uWJMcz1nsQJKFi2VQD0E=",
         "owner": "youwen5",
         "repo": "zen-browser-flake",
-        "rev": "dda00955fd67d2ff9975eafc78fef5f1e41c3b44",
+        "rev": "a2f628a11f83d9d05c90164a52470e558a826d69",
         "type": "github"
       },
       "original": {

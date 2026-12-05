@@ -13,6 +13,7 @@
       # toki pona
       nasin-nanpa-ucsur
       nasin-nanpa-helvetica
+      libertine
     ];
 
     fontconfig = {

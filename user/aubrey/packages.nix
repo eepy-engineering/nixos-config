@@ -125,6 +125,7 @@
           libfaketime
           imhex
           xxd
+          foot
 
           # desktop
           wev
