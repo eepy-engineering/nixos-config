@@ -48,6 +48,7 @@
           switch-toolbox
           jdk25
           scrcpy
+          fsautocomplete
 
           # reading
           foliate

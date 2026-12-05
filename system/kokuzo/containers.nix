@@ -43,6 +43,7 @@
           MAXMEM = "500M";
           GHIDRA_USERS = "aubrey tetra miley jenn amy";
           GHIDRA_IP = "hall.ly";
+          # GHIDRA_KEYSTORE = ""; # todo
         };
         volumes = [ "/mnt/tank/ghidra-repositories:/repos" ];
       };

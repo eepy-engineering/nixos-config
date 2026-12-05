@@ -26,16 +26,12 @@
     pnpm
     nodejs
 
-    #
     fusee-nano
     miniserve
-    rsync
     cloudflared
 
     gdb
 
-    tea
-    gh
     kubectl
     distrobox
   ];

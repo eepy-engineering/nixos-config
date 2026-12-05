@@ -1,7 +1,8 @@
-{ isDesktop, inputs, ... }:
+{ isDesktop, ... }:
 {
   programs.vesktop = {
     enable = isDesktop;
+    mutableSettings = true;
     settings = {
       discordBranch = "canary";
       minimizeToTray = true;

@@ -85,6 +85,7 @@ args@{
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOmGxomnzFUz6CMy9NyghrhN1vQ0oeFw2bBdJEd6M9uH tetraxile@proton.me"
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMfXC+Ahq8kKXBPJK0IGbsvugMHYF3J8HF8ncWrGjp8v tetra@catbox"
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAP7gUFYVgHwwMnB2/tU1DMqzvMvA+CywlCSQnKUqola tetraxile@proton.me"
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINAUNRnulqRiphNYZ0+VxhK3T3n83JSHM/JclIxzSpJp tetra@halastjarna.rocks"
     ];
   };
   # home-manager.users.tetra = import "${args.inputs.tetra-config.outPath}/home";

@@ -30,7 +30,7 @@
     binutils
     openssl
     iperf3
-    rsync
+    openrsync # rsync had vibecoding
     unzrip
     unzip
     ripgrep

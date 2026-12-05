@@ -39,6 +39,7 @@
     ./editorconfig.nix
     ./ghidra.nix
     ./git
+    ./helix
     ./micro.nix
     ./misc.nix
     ./neovim

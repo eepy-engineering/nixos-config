@@ -101,6 +101,7 @@
     nixcord.url = "github:FlameFlag/nixcord";
 
     nixpkgs-smowiki.url = "github:nixos/nixpkgs/cf2189fe1559195d441e39d77127fbad17e83101";
+    nixpkgs-ghidra.url = "github:nixos/nixpkgs/b2433d29596bc700a008ba0c70aa1659e7595b0c";
 
     tangled.url = "git+https://tangled.org/did:plc:j5hmlfdrwkvtxm7cjmu7j2is";
   };
@@ -111,6 +112,7 @@
       nixpkgs-stable,
       nixpkgs-master,
       nixpkgs-smowiki,
+      nixpkgs-ghidra,
       home-manager,
       opnix,
       extensions,
@@ -142,6 +144,9 @@
               system = final.stdenv.hostPlatform.system;
             };
             smowiki-pkgs = import nixpkgs-smowiki {
+              system = final.stdenv.hostPlatform.system;
+            };
+            ghidra-pkgs = import nixpkgs-ghidra {
               system = final.stdenv.hostPlatform.system;
             };
             opnix = opnix.packages.${final.stdenv.hostPlatform.system}.default;

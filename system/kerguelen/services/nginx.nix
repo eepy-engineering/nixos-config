@@ -75,6 +75,26 @@ in
             "/".proxyPass = "http://localhost:3000";
           };
         };
+        "slides.${domain}" = {
+          inherit http2;
+          forceSSL = true;
+          useACMEHost = domain;
+          acmeRoot = null;
+          locations = {
+            "/".proxyPass = "http://localhost:8080";
+            "/ws" = {
+              proxyPass = "http://localhost:3200";
+              extraConfig = ''
+                proxy_set_header X-Real-IP $remote_addr;
+                proxy_set_header Host $host;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+                proxy_http_version 1.1;
+                proxy_set_header Upgrade $http_upgrade;
+                proxy_set_header Connection $connection_upgrade;
+              '';
+            };
+          };
+        };
         "traccar.${domain}" = {
           inherit http2;
           forceSSL = true;

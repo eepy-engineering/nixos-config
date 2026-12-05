@@ -5,6 +5,6 @@
   '';
 
   home.packages = [
-    pkgs.ghidra
+    pkgs.ghidra-pkgs.ghidra
   ];
 }
