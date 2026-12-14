@@ -8,6 +8,12 @@ in
     nginx = {
       enable = true;
       package = pkgs.master-pkgs.nginxStable;
+      appendHttpConfig = ''
+        map $http_upgrade $fluxer_connection_upgrade {
+          default upgrade;
+          ${"''"}      close;
+        }
+      '';
       virtualHosts = {
         ${domain} = {
           inherit http2;
@@ -62,6 +68,33 @@ in
                 proxy_http_version 1.1;
                 proxy_set_header Upgrade $http_upgrade;
                 proxy_set_header Connection $connection_upgrade;
+              '';
+            };
+          };
+        };
+        "fluxer.${domain}" = {
+          inherit http2;
+          forceSSL = true;
+          useACMEHost = domain;
+          acmeRoot = null;
+          extraConfig = ''
+            client_max_body_size 512m;
+          '';
+          locations = {
+            "/" = {
+              proxyPass = "http://localhost:3003";
+              extraConfig = ''
+                proxy_http_version 1.1;
+
+                proxy_set_header Host            $host;
+                proxy_set_header Upgrade         $http_upgrade;
+                proxy_set_header Connection      $fluxer_connection_upgrade;
+                proxy_set_header X-Forwarded-For $remote_addr;
+
+                proxy_read_timeout 3600s;
+                proxy_send_timeout 3600s;
+                proxy_request_buffering off;
+                proxy_buffering off;
               '';
             };
           };

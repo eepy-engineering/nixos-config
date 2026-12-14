@@ -21,11 +21,12 @@ in
 
   opnix = {
     secrets = [
-      {
-        # BETTER_AUTH_SECRET, RC_CLIENT_ID and RC_CLIENT_SECRET, one per line.
-        path = "batchmate-dev.env";
-        reference = "op://Services/batchmate-dev env/notesPlain";
-      }
+      # this shit isn't even in the Services vault rn :/
+      # {
+      #   # BETTER_AUTH_SECRET, RC_CLIENT_ID and RC_CLIENT_SECRET, one per line.
+      #   path = "batchmate-dev.env";
+      #   reference = "op://Services/batchmate-dev env/notesPlain";
+      # }
     ];
     services = [ "podman-batchmate-dev.service" ];
   };

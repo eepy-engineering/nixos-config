@@ -12,5 +12,11 @@
     ./teamspeak
     ./traccar
     ./smo-wiki.nix
+    ./fluxer.nix
   ];
+
+  virtualisation = {
+    podman.enable = true;
+    oci-containers.backend = "podman";
+  };
 }

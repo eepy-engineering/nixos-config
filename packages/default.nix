@@ -57,7 +57,7 @@ pkgs: rec {
           vulkan-headers
           vulkan-loader
           vulkan-tools
-          libz
+          zlib
           bzip2
 
           dotnetCorePackages.dotnet_8.sdk

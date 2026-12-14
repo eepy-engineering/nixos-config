@@ -68,7 +68,7 @@ with lib.types;
       assembleBlock =
         keys:
         filterAttrs (n: v: !(isNull v)) (
-          builtins.removeAttrs keys [
+          removeAttrs keys [
             "vars"
             "json"
           ]
@@ -85,7 +85,7 @@ with lib.types;
       };
       blocks = mkOption {
         type = listOf (keys false);
-        apply = builtins.map assembleBlock;
+        apply = map assembleBlock;
       };
     };
 
@@ -93,7 +93,7 @@ with lib.types;
     let
       cfg = config.i3blocks;
       globalText = generators.toKeyValue { } cfg.global;
-      blocksTexts = builtins.map (block: generators.toINI { } { "${block.name}" = block; }) cfg.blocks;
+      blocksTexts = map (block: generators.toINI { } { "${block.name}" = block; }) cfg.blocks;
       configPath = pkgs.writeText "config" "${globalText}\n${concatLines blocksTexts}";
     in
     {
