@@ -331,6 +331,24 @@
         "type": "github"
       }
     },
+    "flake-utils_8": {
+      "inputs": {
+        "systems": "systems_8"
+      },
+      "locked": {
+        "lastModified": 1794427683,
+        "narHash": "sha256-o7ey9gEilsxaifqJWnBDlYSKbNWYQYtKwDyXeZU2kaU=",
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "cd489559845d81f673a12885576016c65cbe9363",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "type": "github"
+      }
+    },
     "gomod2nix": {
       "inputs": {
         "flake-utils": "flake-utils_7",
@@ -1011,6 +1029,7 @@
         "swim": "swim",
         "tangled": "tangled",
         "tetra-config": "tetra-config",
+        "writ": "writ",
         "zen-browser": "zen-browser_2"
       }
     },
@@ -1250,6 +1269,21 @@
         "type": "github"
       }
     },
+    "systems_8": {
+      "locked": {
+        "lastModified": 1791244623,
+        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
+      }
+    },
     "tangled": {
       "inputs": {
         "fenix": "fenix_2",
@@ -1340,6 +1374,27 @@
         "owner": "numtide",
         "repo": "treefmt-nix",
         "type": "github"
+      }
+    },
+    "writ": {
+      "inputs": {
+        "flake-utils": "flake-utils_8",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797678280,
+        "narHash": "sha256-2CVVbXelC7smv9kqKoZJctZfuLeFb4wLvBoRd9+KLjM=",
+        "ref": "refs/heads/main",
+        "rev": "76f1cfee9a47fef73f71c26473d877cc8947b898",
+        "revCount": 1,
+        "type": "git",
+        "url": "ssh://git@github.com/roobscoob/writ.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@github.com/roobscoob/writ.git"
       }
     },
     "zen-browser": {

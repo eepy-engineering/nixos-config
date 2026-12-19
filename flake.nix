@@ -106,6 +106,14 @@
     tangled.url = "git+https://tangled.org/did:plc:j5hmlfdrwkvtxm7cjmu7j2is";
 
     opentmux.url = "git+https://codeberg.org/opentmux/opentmux.git";
+
+    # writ: short-lived, phone-approved, recorded SSH access for agents
+    # (kokuzo runs an outpost). Private, so fetched over SSH with whoever
+    # deploys' own GitHub key.
+    writ = {
+      url = "git+ssh://git@github.com/roobscoob/writ.git";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
