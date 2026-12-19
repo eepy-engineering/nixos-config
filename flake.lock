@@ -1384,11 +1384,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797678280,
-        "narHash": "sha256-2CVVbXelC7smv9kqKoZJctZfuLeFb4wLvBoRd9+KLjM=",
+        "lastModified": 1797695551,
+        "narHash": "sha256-8mAMf7zE/c+LLDTPK22nxVZ7RfS0eEOoFbOFku0qAWI=",
         "ref": "refs/heads/main",
-        "rev": "76f1cfee9a47fef73f71c26473d877cc8947b898",
-        "revCount": 1,
+        "rev": "5e1cad188e06959ac1c843e4f53a0c0a275ac403",
+        "revCount": 3,
         "type": "git",
         "url": "ssh://git@github.com/roobscoob/writ.git"
       },
