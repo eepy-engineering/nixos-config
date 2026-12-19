@@ -54,6 +54,9 @@ $env.config.hooks.env_change.PWD = (
 )
 
 # tab as 2 space indentation
-tabs 2
+if not $nu.is-lsp {
+  # this stupid fuck has been cooking my lsp for months as far as i can tell
+  tabs 2
+}
 
 $env.XDG_DATA_DIRS = $"($env.XDG_DATA_DIRS):/usr/share:/var/lib/flatpak/exports/share:($env.HOME)/.local/share/flatpak/exports/share";
