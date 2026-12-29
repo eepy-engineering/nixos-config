@@ -5,6 +5,7 @@
     ./kata.nix
     ./nginx.nix
     ./smb.nix
+    ./sophie-uploads.nix
     ./vms
     ./zfs-notifs
     ./containers.nix
