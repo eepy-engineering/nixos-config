@@ -22,6 +22,7 @@
     ./calibre.nix
     ./syncplay.nix
     ./batchmate-dev.nix
+    ./writ-outpost.nix
     ../components/virtualization.nix
 
     ../configuration.nix
