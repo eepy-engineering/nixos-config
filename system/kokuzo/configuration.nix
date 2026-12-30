@@ -22,6 +22,8 @@
     ./calibre.nix
     ./syncplay.nix
     ./batchmate-dev.nix
+    ./zfs-apps-trim.nix
+    ./ub-db-backup.nix
     ../components/virtualization.nix
 
     ../configuration.nix
