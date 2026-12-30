@@ -106,6 +106,14 @@
     tangled.url = "git+https://tangled.org/did:plc:j5hmlfdrwkvtxm7cjmu7j2is";
 
     opentmux.url = "git+https://codeberg.org/opentmux/opentmux.git";
+
+    # writ: short-lived, phone-approved, recorded SSH access for agents
+    # (kokuzo runs an outpost). Private, so fetched over SSH with whoever
+    # deploys' own GitHub key.
+    writ = {
+      url = "git+ssh://git@github.com/roobscoob/writ.git";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -188,20 +196,24 @@
         puppygirl = {
           # aubrey's laptop
           isDesktop = true;
+          allowDirty = true;
           system = "x86_64-linux";
         };
         kokuzo = {
           # nas
           isDesktop = false;
+          allowDirty = false;
           system = "x86_64-linux";
         };
         compute = {
           # compute
           isDesktop = false;
+          allowDirty = false;
           system = "x86_64-linux";
         };
         kerguelen = {
           isDesktop = false;
+          allowDirty = false;
           system = "x86_64-linux";
         };
       };
@@ -229,6 +241,15 @@
                 home-manager.nixosModules.home-manager
                 pia.nixosModules.${config.system}.default
                 ./system/${name}/configuration.nix
+                {
+                  system.configurationRevision =
+                    inputs.self.rev or (
+                      if builtins.getEnv "NIXOS_ALLOW_DIRTY" != "" then
+                        inputs.self.dirtyRev or "dirty"
+                      else
+                        throw "Refusing to build without a clean Git revision."
+                    );
+                }
               ];
             };
         in

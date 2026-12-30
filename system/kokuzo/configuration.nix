@@ -5,6 +5,7 @@
     ./kata.nix
     ./nginx.nix
     ./smb.nix
+    ./sophie-uploads.nix
     ./vms
     ./zfs-notifs
     ./containers.nix
@@ -22,6 +23,7 @@
     ./calibre.nix
     ./syncplay.nix
     ./batchmate-dev.nix
+    ./writ-outpost.nix
     ./zfs-apps-trim.nix
     ./ub-db-backup.nix
     ../components/virtualization.nix

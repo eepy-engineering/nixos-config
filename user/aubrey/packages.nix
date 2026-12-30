@@ -49,6 +49,7 @@
           jdk25
           scrcpy
           fsautocomplete
+          tinymist
 
           # reading
           foliate
@@ -68,6 +69,7 @@
           libreoffice-qt
           typst
           typstyle
+          mupdf
 
           # social
           (discord-canary.override { withVencord = true; })
@@ -76,6 +78,7 @@
 
           # web
           chromium
+          tor-browser
 
           # media
           strawberry
@@ -98,6 +101,7 @@
           archipelago
           wineWow64Packages.waylandFull
           (bottles.override { removeWarningPopup = true; })
+          thcrap-steam-proton-wrapper
 
           # tools
           wl-clipboard

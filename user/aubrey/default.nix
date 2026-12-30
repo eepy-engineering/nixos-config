@@ -32,6 +32,7 @@
     # ./rio.nix
     ./tmux.nix
     ./wezterm
+    ./xterm.nix
     ./zoxide.nix
 
     # development
@@ -39,12 +40,12 @@
     ./editorconfig.nix
     ./ghidra.nix
     ./git
+    ./gram.nix
     ./helix
     ./micro.nix
     ./misc.nix
     ./neovim
     ./vscode
-    ./zed.nix
 
     ./1password.nix
     ./keepassxc.nix

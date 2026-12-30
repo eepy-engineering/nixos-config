@@ -1,8 +1,13 @@
-{ isDesktop, ... }:
+{ isDesktop, pkgs, ... }:
 {
-  programs.zed-editor = {
+  programs.gram = {
     enable = isDesktop;
-    # enable = false;
+    # todo: extensions
+    #   see https://gram-editor.com/docs/languages
+    #   tinymist missing systemwide
+    #   https://tangled.org/niklaskorz.eu/nix-gram-extensions
+    # todo: entire config in nix
+
     #    extensions = [
     #      "lua"
     #      "nix"
