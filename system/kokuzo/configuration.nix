@@ -24,6 +24,8 @@
     ./syncplay.nix
     ./batchmate-dev.nix
     ./writ-outpost.nix
+    ./zfs-apps-trim.nix
+    ./ub-db-backup.nix
     ../components/virtualization.nix
 
     ../configuration.nix
