@@ -34,6 +34,7 @@
           allow 100.64.0.0/10;
           allow 10.0.0.0/8;
           allow 172.16.0.0/12;
+          deny all;
         ";
         locations = {
           "/" = {
