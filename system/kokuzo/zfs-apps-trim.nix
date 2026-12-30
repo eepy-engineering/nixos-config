@@ -3,8 +3,8 @@
 {
   # ZFS read-queue limits, raised live on Dec 26 (async 3 -> 16, sync 10 -> 24).
   # This keeps them after a reboot; the live values are already set.
-  # Kernel command line rather than boot.extraModprobeConfig: that one changes the
-  # initrd, and a new initrd (84 MB) no longer fits on /boot (487 MB, ~36 MB free).
+  # Kernel command line rather than boot.extraModprobeConfig: that one also makes
+  # a new 84 MB initrd, and /boot (487 MB) only has room for a few of those.
   boot.kernelParams = [
     "zfs.zfs_vdev_async_read_max_active=16"
     "zfs.zfs_vdev_sync_read_max_active=24"
